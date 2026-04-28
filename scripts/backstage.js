@@ -1,0 +1,23 @@
+async function fetchData() {
+
+    try{
+
+        const wordAndDefinition = document.getElementById("wordAndDefinition").value.toLowerCase();
+
+        const response = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${wordAndDefinition}`);
+
+        if(!response.ok) {
+            throw new Error("Unable to fetch");
+        }
+
+        const data = await response.json();
+        const definition = data[0].meanings[0].definitions[0].definition;
+        const definitionDisplay = document.getElementById('definition');
+
+        definitionDisplay.src = definition;
+        
+    }
+    catch(error) {
+        console.error(error);
+    }
+}
