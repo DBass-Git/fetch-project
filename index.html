@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Le Dictionary</title>
+    <title>One Definition Dictionary</title>
     <link href="./css/dressingroom.css" rel="stylesheet" />
-    <script src="./scripts/backstage.js" async></script>
+    <script src="./scripts/backstage.js"></script>
 </head>
 <body>
-    <h1>Le Dictionary</h1>
-    <input type="text" id="wordAndDefinition" placeholder="Search for a word">
-    <button onclick="fetchData()">Search</button><br>
-    <p id="definition">[DEFINITION HERE]</p>
+    <h1>One Definition Dictionary</h1>
+    <input type="text" id="wordAndDefinition" placeholder="Search only for the first definition">
+    <button onclick="fetchData()" id="searchButton">Search</button><br>
+    <div id="definition">[DEFINITION HERE]</div>
 </body>
 </html>

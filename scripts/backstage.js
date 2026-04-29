@@ -14,7 +14,7 @@ async function fetchData() {
         const definition = data[0].meanings[0].definitions[0].definition;
         const definitionDisplay = document.getElementById('definition');
 
-        definitionDisplay.src = definition;
+        document.getElementById('definition').textContent = definition;
         
     }
     catch(error) {
