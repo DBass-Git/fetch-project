@@ -21,3 +21,6 @@ async function fetchData() {
         console.error(error);
     }
 }
+document.getElementById('info').addEventListener("click", function() {
+    window.alert("The background is a gradient using the iconic terminal colors: black, red, and green")
+})
