@@ -38,3 +38,7 @@ button#info {
 button#info:hover {
     cursor: pointer;
 }
+div#example {
+    color: white;
+    font-family: "Silkscreen", system-ui;
+}

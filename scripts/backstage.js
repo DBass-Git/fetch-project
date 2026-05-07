@@ -13,8 +13,11 @@ async function fetchData() {
         const data = await response.json();
         const definition = data[0].meanings[0].definitions[0].definition;
         const definitionDisplay = document.getElementById('definition');
+        const example = data[0].meanings[0].definitions[0].example;
+        const exampleDisplay = document.getElementById('example');
 
         document.getElementById('definition').textContent = definition;
+        document.getElementById('example').textContent = example;
         
     }
     catch(error) {
